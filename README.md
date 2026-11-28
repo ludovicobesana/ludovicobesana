@@ -14,8 +14,8 @@ I work across quality engineering, observability, and AI to help teams make bett
 
 | When | Where | Details |
 | :--- | :--- | :--- |
-| **27, 28 Nov 2026** | Devfest Alps 2026 · Torino, Italy 🇮🇹| [Programme & tickets →](https://devfestalps.gdgtorino.it/) | 
 | **1 Dec 2026** | BrowserStack Meetup · Milano, Italy 🇮🇹| [Programme & tickets →](https://luma.com/browse-vj7f) | 
+| **8 Apr 2027** | Swiss Testing Day 2027 · Zurich, Switzerland 🇨🇭| [Programme & tickets →](https://swisstestingday.ch/) | 
 
 [**Explore all talks & presentations →**](https://github.com/ludovicobesana/curriculum-vitae/blob/main/sections/Talks.md)
 
