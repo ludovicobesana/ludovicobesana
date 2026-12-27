@@ -14,6 +14,7 @@ I work across quality engineering, observability, and AI to help teams make bett
 
 | When | Where | Details |
 | :--- | :--- | :--- |
+| **7 Jan 2027** | BrowserStack Webinar · Online 🌐 | [Programme & tickets →](https://www.browserstack.com/webinars/rethinking-modern-test-automation-var) |
 | **8 Apr 2027** | Swiss Testing Day 2027 · Zurich, Switzerland 🇨🇭| [Programme & tickets →](https://swisstestingday.ch/) | 
 
 [**Explore all talks & presentations →**](https://github.com/ludovicobesana/curriculum-vitae/blob/main/sections/Talks.md)
